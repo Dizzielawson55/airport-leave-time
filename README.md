@@ -5,7 +5,7 @@ A simple web app that calculates the best time to leave for the airport based on
 Built as a portfolio project to demonstrate end-to-end product delivery:
 problem discovery → UX design → logic implementation → deployment.
 
-Live demo: 
+Live: Visit https://airport-leave-time.vercel.app/ to interact with the calculator and find when you should leave.
 
 ---
 
